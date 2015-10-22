@@ -4,7 +4,7 @@ Solution:
 Right click the project and select New -> Convert to C/C++ project. 
 
 If this does not help:
-Even thou the project is now a C++ project its not a CDT project and some functions still not work.
+Even though the project is now a C++ project its not a CDT project and some functions still not work.
 
 Solution:
 Copy a .cproject file from another project 
