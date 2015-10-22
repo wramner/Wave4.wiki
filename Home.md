@@ -2,6 +2,7 @@
 
 ###Common problems
 [[Missing .cproject file|missing cproject file]]
+[[Incorrect complier settings|incorrect compiler settings]]
 
 
 
