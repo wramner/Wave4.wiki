@@ -1,1 +1,6 @@
-Welcome to the Wave4 wiki!
+##Välkommen till Wave4 wiki
+
+###Common problems
+ 
+
+
