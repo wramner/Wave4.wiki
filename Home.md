@@ -3,7 +3,7 @@
 ###Common problems
 [[Missing .cproject file|nocproject]]
 
-[test](nocproject)
+[test](nocprojectx)
 
 
 
